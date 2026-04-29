@@ -11,7 +11,7 @@ from cal_mcp.caldav_client import CalDAVClient, CalDAVConfig
 
 mcp = FastMCP(
     "cal-mcp",
-    description="CalDAV calendar and reminders — events, todos, alarms",
+    instructions="CalDAV calendar and reminders — events, todos, alarms",
 )
 
 _client: CalDAVClient | None = None
